@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  gateway:
+    build: .
+    container_name: gateway-service
+    ports:
+      - "9000:9000"
+    restart: unless-stopped
