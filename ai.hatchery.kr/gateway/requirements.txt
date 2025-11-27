@@ -1,0 +1,8 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# 크롤링 패키지 (crawler_service 동적 import를 위해 필요)
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==5.1.0
+selenium>=4.15.2
